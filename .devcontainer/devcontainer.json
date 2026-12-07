@@ -1,6 +1,9 @@
 {
   "name": "File Server REST",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
   "forwardPorts": [3000],
   "portsAttributes": {
     "3000": { "label": "API REST", "onAutoForward": "notify" }
